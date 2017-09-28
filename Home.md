@@ -11,7 +11,7 @@
 </li></ul>
 <p><a name="projectdescription"></a></p>
 <h2 style="border-top:1px solid #7E8998; border-bottom:1px solid #7E8998">Project Description</h2>
-<p>MSCRM ToolKit is a collection of useful tools for people working on Microsoft Dynamics CRM 2011, 2013 and 2015 projects.</p>
+<p>MSCRM ToolKit is a collection of useful tools for people working on Microsoft Dynamics CRM 2011++ projects.</p>
 <p>It is built around features described in the <a href="http://www.microsoft.com/en-us/download/details.aspx?id=44567" target="new">
 Microsoft Dynamics CRM 2015 Software Development Kit.</a></p>
 <p>In the toolkit you can find the following tools:</p>
