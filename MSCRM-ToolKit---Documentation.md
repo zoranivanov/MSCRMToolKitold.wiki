@@ -1,5 +1,4 @@
 <div class="wikidoc">
-<h1>MSCRM ToolKit - Documentation</h1>
 <ul>
 <li><a href="#projectdescription">Project Description</a> </li><li><a href="#requirements">Requirements</a> </li><li><a href="#installationinstructions">Installation Instructions</a> </li><li><a href="#gettingstarted">Getting started</a>
 <ul>
