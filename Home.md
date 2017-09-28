@@ -1,5 +1,5 @@
 <div class="wikidoc">
-<h1>MSCRM ToolKit   Documentation</h1>
+<h1>MSCRM ToolKit - Documentation</h1>
 <ul>
 <li><a href="#projectdescription">Project Description</a> </li><li><a href="#requirements">Requirements</a> </li><li><a href="#installationinstructions">Installation Instructions</a> </li><li><a href="#gettingstarted">Getting started</a>
 <ul>
@@ -65,7 +65,7 @@ Microsoft Dynamics CRM 2015 Software Development Kit.</a></p>
 <p><a name="gettingstarted"></a></p>
 <h2 style="border-top:1px solid #7E8998; border-bottom:1px solid #7E8998">Getting started</h2>
 <p>To start using the application you should launch the main exe file: <strong>MSCRMToolKit.exe</strong></p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427337" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_installFolder.png" alt=""></div>
 <p>The MSCRM ToolKit's main window is like a toolbar from which you can launch the different tools you want to use.You can find the following menu items on the main window:</p>
 <ul>
 <li>File
@@ -92,7 +92,7 @@ Microsoft Dynamics CRM 2015 Software Development Kit.</a></p>
 <p><a name="connectionsmanager"></a></p>
 <h3 style="border-top:1px solid #7E8998; border-bottom:1px solid #7E8998">Connections Manager</h3>
 <p>When launching the Connections Manager for the first time you can start creating a new connection.</p>
-<div style="text-align:center"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=mscrmtoolkit&DownloadId=777505" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_Connection1.png" alt=""></div>
 <p>Tips for creating a new connection:</p>
 <ol>
 <li>The Connection Name cannot contain spaces or specific characters because this value will be used to create files and folders.
@@ -109,13 +109,13 @@ The connection information is saved into the &quot;MSCRMConnections.xml&quot; fi
 <p>After providing all the information about the connection you can Save it.<br>
 You can find the saved connection in the Connections combo box between the other connections you already created. Using this combo box you can navigate through the different connections and modify them.<br>
 Finally you can &quot;Test&quot; the connection to verify that all is well. If the test passes you can close the Connections manager and use the newly created connection in the different tools.</p>
-<div style="text-align:center"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=mscrmtoolkit&DownloadId=777506" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_Connection2.png" alt=""></div>
 <p><a name="log"></a></p>
 <h3 style="border-top:1px solid #7E8998; border-bottom:1px solid #7E8998">Log</h3>
 <p>Most of the actions in the application will generate logs. The logs are written in files in the &quot;log&quot; folder. The log folder can be found in the application installation folder.<br>
 The log is automatically archived in monthly intervals.<br>
 You can use the Log menu in the main window and in the different tools to consult the current log file or to navigate through the archived log files.</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427338" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_logFolder.png" alt=""></div>
 <p><a name="tools"></a></p>
 <h2 style="border-top:1px solid #7E8998; border-bottom:1px solid #7E8998">Tools</h2>
 <p><a name="referencedatatransporter"></a></p>
@@ -161,36 +161,36 @@ The default transaction currency is automatically created on each new environmen
 <strong>Entities selection tips</strong>: <br>
 When creating a Profile for a selected source connection for the first time you need to &quot;Load the Source Structure&quot; to be able to select the available entities. Once the Source structure is loaded it can be reused at will in any Profile. Make sure you Reload
  the structure if the CRM customization changes.</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427346" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_transportationprofilenew1.png" alt=""></div>
 <p>The Transportation Order is important to respect the entities dependencies.<br>
 Example: The Contact entity depends of the Account entity. So you need to import the Account entity before the Contact entity.</p>
 <p><strong>Selected entities details</strong><br>
 Use the &quot;...&quot; button next to each selected entity to setup the selected attributes details and the records filter.</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=438212" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_fetchxmlquery3.png" alt=""></div>
 <p>By default all the attributes of the entity are selected for transport. You can un-check the attributes you don't want to transport.
 <strong>Setting up a records filter:</strong><br>
 You can filter the download records from the source environment using FetchXML query filter. You should use the &quot;Advanced Find&quot; feature in the CRM to generate the FetchXMl query and extract the filter.</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427335" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_fetchxmlquery1.png" alt=""></div>
 <p>Open the downloaded FetchXML query into your favorite XML editor (Notepad&#43;&#43;, Notepad or else), copy the filter section from the query and paste it into the Filter editor:</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427336" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_fetchxmlquery2.png" alt=""></div>
 <p><br>
 <br>
 <strong>Records Mapping</strong>: <br>
 Click on the Records Mapping button to open the Records Mapping wizard. Add a new Record Mapping, select the &quot;transactioncurrency&quot; entity; set the default currency Id form the Source deployment; set the default currency Id form the Target deployment :</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=747582" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_recordsmapping.png" alt=""></div>
 <h4>Running a Transportation Profile</h4>
 <p>Press the Run Profile button to run the current profile.</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427344" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_runningtransportationprofile1.png" alt=""></div>
 <p>You have the possibility to stop the execution of the transport.<br>
 When the profile execution is over you can view the report of the execution by clicking the button &quot;Transport Report&quot;:</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427349" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_transportreport1.png" alt=""></div>
 <p>If there are import failures during the profile execution the button &quot;Failures Report&quot; will be visible. By clicking on this button you can open and see the failures details in Excel:</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427348" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_transportfailures1.png" alt=""></div>
 <h4>Scheduling a Transportation Profile</h4>
 <p>Another way of executing a Transportation Profile is by using the respective Command Line tool:
 <strong>&quot;MSCRMReferenceDataTransporterCMD.exe&quot;</strong> which can be found in the application install folder. Launching the command line tool without arguments will list the created Transportation Profiles and wait for a profile selection to run it. Another
  option is to provide the Profile name as an argument to run it directly.</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427342" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_referencetransporterCMD1.png" alt=""></div>
 <p>After having created a Transportation Profile you can schedule it for execution using the Windows task scheduler. Make sure to provide the Profile Name as an argument in the scheduled task.</p>
 <p>The content of the profiles is stocked in the folder &quot;ReferenceDataTransporter&quot; in the application install folder. For each Profile you will find the Profile folder named by the Profile Name. In it you there are 2 folders:</p>
 <ol>
@@ -229,15 +229,15 @@ When use the N:N Associations Transporter:</p>
 <strong>N:N Relationships selection tips</strong>: <br>
 When creating a Profile for a selected source connection for the first time you need to &quot;Load the Source Structure&quot; to be able to select the available N:N Relationships. Once the Source structure is loaded it can be reused at will in any Profile. Make sure
  you Reload the structure if the CRM customization changes.</p>
-<div style="text-align:center"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=mscrmtoolkit&DownloadId=777502" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_NNTransporter1.png" alt=""></div>
 <h4>Running a N:N Transport Profile</h4>
 <p>Press the Run Profile button to run the current profile.</p>
-<div style="text-align:center"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=mscrmtoolkit&DownloadId=777501" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_NNTransporter2.png" alt=""></div>
 <p>You have the possibility to stop the execution of the transport.<br>
 When the profile execution is over you can view the report of the execution by clicking the button &quot;Transport Report&quot;:</p>
-<div style="text-align:center"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=mscrmtoolkit&DownloadId=777503" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_NNTransporter3.png" alt=""></div>
 <p>If there are import failures during the profile execution the button &quot;Failures Report&quot; will be visible. By clicking on this button you can open and see the failures details in Excel:</p>
-<div style="text-align:center"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=mscrmtoolkit&DownloadId=777504" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_NNTransporter4.png" alt=""></div>
 <h4>Scheduling a N:N Transport Profile</h4>
 <p>Another way of executing a N:N Transport Profile is by using the respective Command Line tool:
 <strong>&quot;MSCRMNtoNAssociationsTransportManagerCMD.exe&quot;</strong> which can be found in the application install folder. Launching the command line tool without arguments will list the created N:N Transport Profiles and wait for a profile selection to run it.
@@ -274,15 +274,15 @@ When use the Data Export Manager:</p>
 <p>&nbsp;</p>
 <h4>Creating a new Data Export Profile</h4>
 <p>Provide all the necessary information for the Data Export Profile and Save it using the menu item File =&gt; Save or the keyboard shortcuts (Ctrl&#43;S).</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=423818" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_dataexport1.png" alt=""></div>
 <p><strong>Creating the FetchXML query:</strong><br>
 You should use the &quot;Advanced Find&quot; feature in the CRM to generate the FetchXMl query:</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427335" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_fetchxmlquery1.png" alt=""></div>
 <p>Open the downloaded FetchXML query into your favorite XML editor (Notepad&#43;&#43;, Notepad or else), copy the entire FetchXML query from the query and paste it into the Query editor:</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=438213" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_fetchxmlquery4.png" alt=""></div>
 <h4>Running a Data Export Profile</h4>
 <p>Press the Run Profile button to run the current profile. When the profile execution is over you can view the report of the execution by clicking the button &quot;Data Export Report&quot;:</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=423821" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_dataexportreport1.png" alt=""></div>
 <h4>Scheduling a Data Export Profile</h4>
 <p>Another way of executing a Data Export Profile is by using the respective Command Line tool:
 <strong>&quot;MSCRMDataExportManagerCMD.exe&quot;</strong> which can be found in the application install folder. Launching the command line tool without arguments will list the created Data Export Profiles and wait for a profile selection to run it. Another option is
@@ -306,7 +306,7 @@ To use the Entities Diagrams generation tool you must have Microsoft Visio 2010 
 You have to download the Metadata from the CRM before exporting the structure.<br>
 Select the connection from which you want to download the Metadata and press the &quot;Load entities from Source&quot; button. When the download is finished the entities will be displayed in the Checkbox list.</p>
 <p>&nbsp;</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=1429741" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_exportstructure2.png" alt=""></div>
 <p>&nbsp;</p>
 <ol>
 <li><strong>Entities and Attributes structure export:</strong><br>
@@ -337,7 +337,7 @@ Step 3: Select the following metadata attributes for export:</p>
 <p>Step 4: Export the Structure<br>
 Step 5: Open the Exported file in Excel<br>
 Step 6: Filter the 2 columns <strong>EntityIsAuditEnabled</strong> and <strong>AttributeIsAuditEnabled</strong> to display only the &quot;True&quot; value.</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=461502" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_structureusecase1.png" alt=""></div>
 <p><br>
 This will give you all the audited fields in the CRM<br>
 <br>
@@ -349,7 +349,7 @@ Step 1: Download the CRM structure.<br>
 Step 2: Select the 4 entities<br>
 Step 4: Generate the relationship diagram<br>
 Step 5: Open the generated diagram in Visio</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=461506" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_structureusecase2.png" alt=""></div>
 <p><br>
 This will give you the relationship diagram for the 4 entities</p>
 <p>&nbsp;</p>
@@ -359,7 +359,7 @@ This will give you the relationship diagram for the 4 entities</p>
 You should modify these values only if asked by Microsoft Dynamics CRM support engineer.<br>
 For more information visit: <a href="http://msdn.microsoft.com/en-us/library/gg328128" target="new">
 http://msdn.microsoft.com/en-us/library/gg328128</a></p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427331" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_deploymentproperties1.png" alt=""></div>
 <p><a name="solutionsexportmanager"></a><a name="solutionstransporter"></a></p>
 <h3 style="border-top:1px solid #7E8998; border-bottom:1px solid #7E8998">Solutions Transporter</h3>
 <p>The Solutions Transporter can be used for transporting solutions between CRM deployments.<br>
@@ -397,16 +397,16 @@ When use the Solutions Export Manager:</p>
 <p>Provide all the necessary information for the Solutions Transport Profile and Save it using the menu item File =&gt; Save or the keyboard shortcuts (Ctrl&#43;S).<br>
 <br>
 Load the list of solutions from the source deployment for selection.</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=811039" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_solutionstransporter1.png" alt=""></div>
 <h4>Running a Solutions Transport Profile</h4>
 <p>Press the Run Profile button to run the current profile.</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=811040" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_solutionstransporter2.png" alt=""></div>
 <p>Hints:</p>
 <ul>
 <li>You have the possibility to stop the transport by pressing the <strong>Stop Transport</strong> button
 </li><li>After the solutions import is done you can use the Import logs menu item to open in Excel the Solutions Import Logs
 </li></ul>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=811041" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_solutionstransporter3.png" alt=""></div>
 <h4>Scheduling a Solutions Transport Profile</h4>
 <p>Another way of executing a Solutions Transport Profile is by using the respective Command Line tool:
 <strong>&quot;MSCRMSolutionsTransporterCMD.exe&quot;</strong> which can be found in the application install folder. Launching the command line tool without arguments will list the created Solutions Transport Profiles and wait for a profile selection to run it. Another
@@ -427,7 +427,7 @@ The ZIP archives are named by the solution name and the export Date as a suffix.
 <li>You can reload the list of solution import jobs at will to refresh the list </li><li>Only the 5000 newest Solution Import Jobs are loaded. </li><li>Use the <strong>Download log</strong> button on each line to download the Import log file and open it in Excel.
 </li><li>The downloaded Import log files are storred in the <strong>SolutionsImportJobsViewer</strong> folder
 </li></ul>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=810995" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_solutionsimportjobviewer1.png" alt=""></div>
 <p><a name="workflowexecutionmanager"></a></p>
 <h3 style="border-top:1px solid #7E8998; border-bottom:1px solid #7E8998">Workflow Execution Manager</h3>
 <p>The Workflow Execution Manager can be used for executing workflows on a CRM deployment.
@@ -448,7 +448,7 @@ When use the Workflow Execution Manager:</p>
 Select the connection on which you will execute the workflows.<br>
 Download the list of workflows for selection.<br>
 The list of workflows will contain all the workflows visible by your user account and for which the option &quot;Available for execution on demand&quot; is checked.</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=427350" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_workflowsexecution1.png" alt=""></div>
 <h4>Running a Workflow Execution Profile</h4>
 <p>Press the Run Profile button to run the current profile.</p>
 <h4>Scheduling a Workflow Execution Profile</h4>
@@ -464,7 +464,7 @@ After having created a Workflow Execution Profile you can schedule it for execut
 </li><li>Press the &quot;Get Records Number&quot; button to generate a XML file (can be opened in Excel) of the entities with the respective records number.
 </li></ol>
 <p>&nbsp;</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=534149" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_recordsnumber1.png" alt=""></div>
 <p><a name="auditexportmanager"></a></p>
 <h3 style="border-top:1px solid #7E8998; border-bottom:1px solid #7E8998">Audit Export Manager</h3>
 <p>This tool can be used to export Audit details form the CRM.</p>
@@ -500,7 +500,7 @@ The lists of Actions, Operations, Users, Entities will automatically be filled i
 <br>
 Select the Audit Type. Depending on the selected Audit Type, the Action, Operation, Users, Entities lists will be Enabled.<br>
 The selection of the Encoding is important for the specific language export. The date filter is optional but recommended to avoid downloading a huge amount of data.</p>
-<div style="text-align:center"><img src="http://www.codeplex.com/Download?ProjectName=mscrmtoolkit&DownloadId=534148" alt=""></div>
+<div style="text-align:center"><img src="https://github.com/zoranivanov/MSCRMToolKit/blob/master/docs/Documentation_AuditExportManager1.png" alt=""></div>
 <h4>Running an Audit Export Profile</h4>
 <p>Press the Run Profile button to run the current profile.<br>
 When the running is finished a new button sill appear on the Interface inviting the user to open in Excel the exported data.</p>
